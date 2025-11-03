@@ -1,0 +1,28 @@
+# متطلبات المشروع
+# Project Requirements
+
+# مكتبات معالجة البيانات (Data Processing Libraries)
+pandas==2.0.3
+numpy==1.24.3
+
+# مكتبات الرسوم البيانية (Visualization Libraries)
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# مكتبات معالجة الصور (Image Processing Libraries)
+Pillow==10.0.0
+opencv-python==4.8.0.76
+
+# مكتبات التعلم الآلي (Machine Learning Libraries)
+scikit-learn==1.3.0
+tensorflow==2.13.0
+
+# مكتبات تطوير الويب (Web Development Libraries)
+fastapi==0.101.1
+uvicorn==0.23.2
+python-multipart==0.0.6
+jinja2==3.1.2
+
+# مكتبات إضافية (Additional Libraries)
+pydicom==2.4.3
+
